@@ -3,4 +3,49 @@
 .container {
     font-family: Arial, sans-serif;
     padding: 20px;
+    background-color: green;
 }
+
+.cabecalho {
+    background-color: #b0b3b2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.conteudo {
+    background-color: rgb(196, 196, 196);
+    color: chocolate;
+}
+
+.container p {
+    color: blue;
+}
+
+.conteudo p {
+    color: #E4005A;
+    font-size: 42px;
+}
+
+.conteudo p:nth-of-type(3) {
+    color: purple;
+    text-decoration: underline;
+}
+
+.titulo-principal {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.subtitulo {
+    color: rgb(226, 43, 104);
+}
+
+@media (max-width: 480px) {
+    .container {
+        background-color: #ADD8E6;
+    }
+}
+        
+    
